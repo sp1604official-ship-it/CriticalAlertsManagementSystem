@@ -1,0 +1,53 @@
+name: cams
+description: Critical Alerts Management System
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+
+
+  # SMS reading — Android inbox access
+  telephony: ^0.2.0
+
+  # Local notifications
+  flutter_local_notifications: ^17.2.2
+
+  # Audio playback for beep alarm
+  audioplayers: ^6.0.0
+
+  # SQLite local database
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+
+  # State management
+  provider: ^6.1.2
+
+  # Permissions management
+  permission_handler: ^11.3.1
+
+  # Local encryption
+  encrypt: ^5.0.3
+  pointycastle: ^3.7.4
+
+  # Device type detection (emulator vs real)
+  device_info_plus: ^10.1.2
+
+  # Shared preferences for settings
+  shared_preferences: ^2.3.2
+
+  # Date formatting
+  intl: ^0.19.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
+    - assets/images/
